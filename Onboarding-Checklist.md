@@ -1,0 +1,1 @@
+Write a 5-step developer setup checklist(node setup, environment variables, local test suite, PR review guidelines)
