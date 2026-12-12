@@ -1,0 +1,1 @@
+Write severity definitions (SEV-1, SEV-2, SEV-3) and escalation procedures
